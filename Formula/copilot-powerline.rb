@@ -1,25 +1,25 @@
 class CopilotPowerline < Formula
   desc "A fast, customizable powerline status line for GitHub Copilot CLI"
   homepage "https://github.com/xpepper/copilot-powerline"
-  version "0.16.0"
+  version "0.17.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xpepper/copilot-powerline/releases/download/v0.16.0/copilot-powerline-aarch64-apple-darwin.tar.xz"
-      sha256 "7159f3c07d356e4a52bb67c018a9f531eac8ef51a56885ef8d1f48142eaf6f62"
+      url "https://github.com/xpepper/copilot-powerline/releases/download/v0.17.0/copilot-powerline-aarch64-apple-darwin.tar.xz"
+      sha256 "1d71d11cddbbc820ac8329b1e3a45c0ce76dccee4b7fc97cf93ca8a2f51d78a0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xpepper/copilot-powerline/releases/download/v0.16.0/copilot-powerline-x86_64-apple-darwin.tar.xz"
-      sha256 "074c1ac5e722faed2df7a55013e0832245832310ce68e84aa1df1c4620dc8f5b"
+      url "https://github.com/xpepper/copilot-powerline/releases/download/v0.17.0/copilot-powerline-x86_64-apple-darwin.tar.xz"
+      sha256 "40954b731c977ba7c2b8d412465097af1d8fdb7f5ac9414b808073953fcb5663"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xpepper/copilot-powerline/releases/download/v0.16.0/copilot-powerline-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d6916ab0f13eafea2b29be7a38304ca3aa6f7863ddd00520907773884eeab9c8"
+      url "https://github.com/xpepper/copilot-powerline/releases/download/v0.17.0/copilot-powerline-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c9eaa85bdb18c873330ab0dc105b674d5ba50f2285ab8814f2cb613b9a9a471a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xpepper/copilot-powerline/releases/download/v0.16.0/copilot-powerline-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2f1c27615fa9cbbd78f8bcd8a3ce20db7896c15056d7c1c47b64d92b83ecef5f"
+      url "https://github.com/xpepper/copilot-powerline/releases/download/v0.17.0/copilot-powerline-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e79a2a383ad749ed539bdf9052e5b8d7463a2db02ecaa1231a6acc4a43925737"
     end
   end
   license "MIT"
